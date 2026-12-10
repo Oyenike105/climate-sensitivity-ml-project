@@ -1,7 +1,11 @@
-pandas
 numpy
+pandas
+scipy
+scikit-learn
 matplotlib
 seaborn
-scikit-learn
-jupyter
-imbalanced-learn
+xgboost
+shap
+joblib
+jupyterlab
+notebook

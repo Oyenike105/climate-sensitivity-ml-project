@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Research datasets - keep out of GitHub
+data/Train.csv
+data/Test.csv
+
+# Individual-level predictions
+reports/final_test_predictions.csv
+
+# Saved model binaries - review before sharing
+saved_models/*.joblib

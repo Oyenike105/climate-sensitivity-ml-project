@@ -1,0 +1,10 @@
+Feature,Importance
+num__avg_temperature,0.25772758166881427
+num__precipitation,0.25557797781785274
+num__temperature_range,0.23757028038648517
+num__latitude,0.10591739397805407
+num__longitude,0.10472125113914993
+cat__gender_Female,0.01253923932218662
+cat__gender_Male,0.01182412451581147
+cat__zone_Rural,0.007836179373032765
+cat__zone_Peri_urban,0.006285971798612846
